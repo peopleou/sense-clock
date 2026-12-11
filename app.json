@@ -20,12 +20,13 @@
     "dataNode"
   ],
   "networkDomains": [
-    "*"
+    "api.open-meteo.com",
+    "geocoding-api.open-meteo.com"
   ],
   "dataNodes": {
     "config": {
       "scope": "user",
-      "isPublic": false
+      "isPublic": true
     }
   },
   "microAppId": "peopleou-senseclock",
@@ -60,7 +61,6 @@
         "configComponentName": "senseclock-config",
         "size": [
           "4x4",
-          "4x2",
           "2x4",
           "2x2",
           "1x2",

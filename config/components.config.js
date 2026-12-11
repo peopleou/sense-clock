@@ -46,7 +46,7 @@ export default {
     'senseclock-widget': {
       component: ClockWidget,
       configComponentName: 'senseclock-config',
-      size: ['4x4', '4x2', '2x4', '2x2', '1x2', '1xfull'],
+      size: ['4x4', '2x4', '2x2', '1x2', '1xfull'],
       background: '',
       widgetName: '$t:WIDGET_NAME',
       widgetDescription: '$t:WIDGET_DESC',

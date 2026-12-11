@@ -2,6 +2,17 @@
 
 经典 HTC Sense 风格的翻页时钟天气微应用。机场航班牌式的 split-flap 翻页数字，实时天气与深色皮革磨砂背景。
 
+## 截图
+
+| 4x4 卡片 | 1xfull 通栏 |
+|---|---|
+| ![4x4](docs/screenshots/01-widget-4x4.png) | ![1xfull](docs/screenshots/02-widget-1xfull.png) |
+
+| 2x4 卡片 | 主展示窗口 | 设置面板 |
+|---|---|---|
+| ![2x4](docs/screenshots/03-widget-2x4.png) | ![main](docs/screenshots/04-main-window.png) | ![settings](docs/screenshots/05-settings-panel.png) |
+
+
 ## 功能
 
 - **翻页数字时钟**：时/分两张白色翻页卡（Roboto Thin 极细数字、水平中缝、投影），翻页动画可关，支持 12/24 小时制
@@ -10,7 +21,7 @@
 - **点击翻页**：4x4 / 2x2 卡片点击在「时钟 → 7天预报 → 月历」三页间切换（3D 翻页动效）
 - **主展示窗口**：大号翻页时钟 + 详细天气 + 7 天预报 + 月历
 - **城市设置**：输入城市名即搜（Open-Meteo 地理编码，支持中文名）
-- **多尺寸卡片**：4x4（翻页+天气+5天预报）/ 2x2（翻页+天气）/ 4x2、2x4（翻页+天气）/ 1x2（粗体时钟+天气）/ 1xfull（翻页时钟 + 7 天天气 + 日期农历节气）
+- **多尺寸卡片**：4x4（翻页+天气+5天预报）/ 2x2（翻页+天气）/ 2x4（翻页+天气，宽高比自动横竖）/ 1x2（粗体时钟+天气）/ 1xfull（翻页时钟 + 7 天天气 + 日期农历节气）
 - **写实天气图标**：日/月/云团/雨滴/雪花/闪电均带渐变与高光，接近 HTC 原版观感
 - **农历节气**：由浏览器内置 ICU 中国历计算农历月日与干支，附今日/下一个节气
 
@@ -60,4 +71,4 @@ npm run build    # 构建到 dist/
 npm run pack     # 打包 zip 到 packages/
 ```
 
-预览页 `preview.html` 使用模拟数据展示所有组件效果：`?solo=1xfull` / `?solo=4x2` 按真实像素单看某个尺寸，`?settings=1` 看设置面板。
+预览页 `preview.html` 使用模拟数据展示所有组件效果：`?solo=1xfull` / `?solo=2x4` 按真实像素单看某个尺寸，`?settings=1` 看设置面板。

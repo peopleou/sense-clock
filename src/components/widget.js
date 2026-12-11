@@ -82,8 +82,9 @@ export class Widget extends SunPanelWidgetElement {
     if (gs === '4x4') return 'flip-full';
     if (gs === '2x2') return 'flip-compact';
     if (gs === '1x2') return 'bar';
-    // 4x2（或另一种命名的 2x4）：翻页时钟 + 天气，按实测宽高比决定横/竖
-    if (gs === '4x2' || gs === '2x4') return w >= h ? 'flip-wide' : 'flip-tall';
+    // 2x4（官方尺寸：2 行 × 4 列）：翻页时钟 + 天气，按实测宽高比决定横/竖
+    // 4x2 已不在上架尺寸列表内，保留兼容：老卡片升级后仍能正常显示
+    if (gs === '2x4' || gs === '4x2') return w >= h ? 'flip-wide' : 'flip-tall';
     if (gs === '1xfull') return 'fullbar';
     // ---- 兜底：按实测尺寸/宽高比判断 ----
     const r = w / Math.max(1, h);

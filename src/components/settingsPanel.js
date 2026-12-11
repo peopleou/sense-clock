@@ -250,7 +250,13 @@ export class SettingsPanel extends LitElement {
     .result:hover { background:#1c2746; }
     .result span { color:#8fa2c8; font-size:11px; }
     .row { display:flex; align-items:center; justify-content:space-between; padding:8px 0; font-size:13px; }
-    .check input { width:18px; height:18px; accent-color:#4f78d8; }
+    .check input { -webkit-appearance:none; appearance:none; margin:0; width:18px; height:18px; flex:0 0 auto;
+      border:1px solid #3c4d75; border-radius:5px; background:#151d36; cursor:pointer; position:relative;
+      transition:background .15s, border-color .15s; }
+    .check input:hover { border-color:#5570a8; }
+    .check input:checked { background:#4f78d8; border-color:#4f78d8; }
+    .check input:checked::after { content:''; position:absolute; left:5px; top:1.5px; width:4px; height:9px;
+      border:2px solid #fff; border-top:0; border-left:0; transform:rotate(42deg); }
     .seg { display:flex; border:1px solid #2b3a5c; border-radius:8px; overflow:hidden; }
     .seg button { padding:6px 16px; background:#151d36; color:#a9b8d6; border:0; cursor:pointer; font-size:13px; }
     .seg button.on { background:#4f78d8; color:#fff; }
