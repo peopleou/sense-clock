@@ -1,0 +1,76 @@
+{
+  "appJsonVersion": "1.1",
+  "author": "peopleou",
+  "version": "1.0.0",
+  "entry": "main.js",
+  "icon": "icon.png",
+  "debug": false,
+  "appInfo": {
+    "appName": "$t:APP_NAME",
+    "description": "$t:APP_DESCRIPTION",
+    "networkDescription": "$t:NETWORK_DESCRIPTION"
+  },
+  "locales": {
+    "zh-CN": "zh-CN.json",
+    "en-US": "en-US.json"
+  },
+  "defaultLocale": "zh-CN",
+  "permissions": [
+    "network",
+    "dataNode"
+  ],
+  "networkDomains": [
+    "*"
+  ],
+  "dataNodes": {
+    "config": {
+      "scope": "user",
+      "isPublic": false
+    }
+  },
+  "microAppId": "peopleou-senseclock",
+  "apiVersion": "1.0.19",
+  "components": {
+    "pages": {
+      "senseclock-config": {
+        "background": "#0b1020",
+        "backgroundDark": "#0b1020",
+        "headerTextColor": "#ffffff",
+        "headerTextColorDark": "#ffffff",
+        "width": 600,
+        "height": 720,
+        "move": true,
+        "resize": true
+      },
+      "senseclock-main": {
+        "type": "main",
+        "background": "#0b1020",
+        "backgroundDark": "#0b1020",
+        "headerTextColor": "#ffffff",
+        "headerTextColorDark": "#ffffff",
+        "width": 1120,
+        "height": 760,
+        "showFullscreenBtn": true,
+        "resize": true,
+        "move": true
+      }
+    },
+    "widgets": {
+      "senseclock-widget": {
+        "configComponentName": "senseclock-config",
+        "size": [
+          "4x4",
+          "4x2",
+          "2x4",
+          "2x2",
+          "1x2",
+          "1xfull"
+        ],
+        "background": "",
+        "widgetName": "$t:WIDGET_NAME",
+        "widgetDescription": "$t:WIDGET_DESC",
+        "sort": 10
+      }
+    }
+  }
+}
